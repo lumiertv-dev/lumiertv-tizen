@@ -1,0 +1,24 @@
+LumierTV Player for Samsung TV - Licence
+
+Copyright (c) 2026 LumierTV. All rights reserved.
+
+1. You may use LumierTV Player free of charge, on as many devices as you like.
+
+2. You may copy and redistribute the unmodified package files (.wgt) published in this repository, in any
+   medium and free of charge, including in app catalogues and installers such as Apps2Samsung and its
+   community package catalogue. Signing a package again with another certificate so that it can be installed
+   on a TV, and renaming the file, do not count as a modification.
+
+3. You may not sell the app, change it, publish changed versions, remove its name or notices, or present it
+   as your own work. Taking it apart is allowed only where the law permits it in spite of this restriction,
+   and for checking its security.
+
+4. The app contains no channels, playlists or other content. You are responsible for the playlists you add
+   and for having the right to watch what they offer.
+
+5. The app contains open-source parts (Preact, core-js, regenerator-runtime, pako and qrcode-generator) under
+   their own licences, which are shown in the app under Settings > About. This licence does not limit your
+   rights under them.
+
+6. THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. TO THE EXTENT PERMITTED BY
+   LAW, THE AUTHORS ARE NOT LIABLE FOR ANY DAMAGE ARISING FROM ITS USE.
