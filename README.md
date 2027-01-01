@@ -13,8 +13,8 @@ playlists; the app plays them.
 
 ## What it does
 
-* **Playlists** by M3U / M3U8 link or Xtream Codes login, several at once. Type them on the TV or on your
-  phone (scan a QR code).
+* **Playlists** by M3U / M3U8 link or Xtream Codes login, several at once. Type them on the TV, on your
+  phone (scan a QR code), or manage them all on our website with your phone or computer.
 * **Live TV** with a TV guide or a channel list, small picture, quick channel changes, favourites and search.
 * **TV guide** from your provider (XMLTV), with programme details, now and next.
 * **Catch-up** for channels that offer it.
@@ -119,11 +119,15 @@ If the new version isn't in the list yet, try again some hours later or use the 
 
 ## Privacy
 
-* Your playlists and passwords stay on your TV, passwords and links are stored encrypted.
+* Your passwords and links are stored encrypted on your TV.
 * The app has no ads of its own, no accounts and no usage statistics.
 * It connects to your provider; to TMDB for movie information; to OpenSubtitles.com when you look for
-  subtitles; to GitHub once a day to look for a newer version; and to its phone setup service only while you
+  subtitles; to GitHub at every start to look for a newer version; and to its phone setup service only while you
   use "Use my phone" or "Send to support" (both end-to-end encrypted).
+* Playlists on our website: once you have opened **Add playlist**, the app keeps an encrypted list of your playlists'
+  names and types online and looks there for your changes. Logins never appear in that list. A login or link you type on the website is
+  encrypted in your browser, only your TV can read it, and it is deleted online when the TV has picked it up. Keep the
+  device key to yourself: whoever has it can change your playlists. **New key** locks everyone else out.
 * Trailers are played by YouTube's own player (it may show adverts), and YouTube is contacted only when you press
   **Trailer**. By watching one you agree to [YouTube's Terms of Service](https://www.youtube.com/t/terms); see also
   [Google's privacy policy](https://policies.google.com/privacy).

@@ -1,5 +1,11 @@
 # What's new
 
+## 1.0.8
+
+- New: manage your playlists on our website. Scan the QR code on Add playlist, or type the MAC address and device key shown there. Playlists added, changed or deleted on the website appear on the TV by themselves
+- A playlist can get its own PIN on the website
+- The app looks for a new version at every start; Later hides the message until the next day
+
 ## 1.0.7
 
 - If the provider's TV guide is empty for a while, the guide you already had stays, and the app looks again every 2 hours
