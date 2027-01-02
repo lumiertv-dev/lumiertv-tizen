@@ -1,5 +1,9 @@
 # What's new
 
+## 1.0.9
+
+- Fixed: a playlist added on the website could stop with "error 404" the first time, when the provider refuses two logins in quick succession. The app now waits a moment and tries again by itself
+
 ## 1.0.8
 
 - New: manage your playlists on our website. Scan the QR code on Add playlist, or type the MAC address and device key shown there. Playlists added, changed or deleted on the website appear on the TV by themselves
